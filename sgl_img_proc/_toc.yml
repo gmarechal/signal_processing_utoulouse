@@ -20,7 +20,7 @@ parts:
     - file: tidal_wave
     - file: tidal_analysis
     - file: harmonics_analysis
-    
+
   - caption: Sentinel 2
     chapters:
     - file: sentinel_2
